@@ -1,0 +1,8 @@
+transformers
+torch
+pillow
+gradio
+openai
+polars
+seaborn
+scikit-learn
